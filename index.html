@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero K Ltd - Imyenda n'Inkweto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Global */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #fdf6f0;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #ff6f61;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #ff856d;
+        }
+        nav a {
+            padding: 15px 25px;
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #ff4f3d;
+            border-radius: 5px;
+        }
+
+        /* Main */
+        main {
+            padding: 40px 20px;
+        }
+
+        /* Products */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .product {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .product:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .product img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .product h3 {
+            padding: 15px;
+            font-size: 1.2rem;
+        }
+        .product p {
+            padding: 0 15px 15px;
+            color: #555;
+        }
+
+        /* Form */
+        form {
+            max-width: 600px;
+            margin: 50px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        form h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #ff6f61;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+        form button {
+            width: 100%;
+            padding: 15px;
+            background-color: #ff6f61;
+            color: white;
+            border: none;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        form button:hover {
+            background-color: #ff4f3d;
+        }
+
+        /* Links Section */
+        .link-section {
+            text-align: center;
+            margin: 50px 0;
+        }
+        .link-section a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #ff6f61;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .link-section a:hover {
+            color: #ff4f3d;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive */
+        @media(max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+            nav a {
+                padding: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Zero K Ltd</h1>
+<h1><p>Art:Big level </p style="color:blue";></h1>
+<h3><p>Fashion:ISHIMWE Reponse </p></h3>
+    </header>
+
+    <nav>
+        <a href="#products">Ibicuruzwa</a>
+        <a href="#contact">Twandikire</a>
+        <a href="#links">Imbuga Nkoranyambaga</a>
+    </nav>
+
+    <main>
+        <!-- Products -->
+        <section id="products">
+            <h2 style="text-align:center; color:#ff6f61;">Ibicuruzwa byacu</h2>
+            <div class="products">
+                <div class="product">
+                    <img src="11.png" alt="Imyenda 1">
+                    <h3>Imyenda 1</h3>
+                    <p>Igiciro: 30,000 RWF</p>
+                </div>
+                <div class="product">
+                    <img src="rrr.png" alt="Inkweto 1">
+                    <h3>Inkweto 1</h3>
+                    <p>Igiciro: 50,000 RWF</p>
+                </div>
+                <div class="product">
+                    <img src="22.png" alt="Imyenda 2">
+                    <h3>Imyenda 2</h3>
+                    <p>Igiciro: 40,000 RWF</p>
+                </div>
+                <div class="product">
+                    <img src="Timberland.jpg" alt="Inkweto 2">
+                    <h3>Inkweto 2</h3>
+                    <p>Igiciro: 60,000 RWF</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section id="contact">
+            <form id="contactForm">
+                <h2>Twandikire</h2>
+                <input type="text" id="name" placeholder="Izina ryawe" required>
+                <input type="email" id="email" placeholder="Email yawe" required>
+                <textarea id="message" rows="5" placeholder="Ubutumwa bwawe" required></textarea>
+                <button type="submit">Ohereza</button>
+            </form>
+        </section>
+
+        <!-- Links -->
+        <section id="links" class="link-section">
+            <h2 style="color:#ff6f61;">Dukurikire ku mbuga nkoranyambaga</h2>
+            <a href="https://www.facebook.com">Facebook</a>
+            <a href="https://www.instagram.com">Instagram</a>
+            <a href="https://www.twitter.com">Twitter</a>
+            <a href="https://www.linkedin.com">LinkedIn</a>
+            <a href="https://www.tiktok.com">TikTok</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Zero K Ltd - By Ishimwe</p>
+    </footer>
+
+    <script>
+        // JS yo kohereza form
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', function(e){
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            alert(`Murakoze ${name}! Ubutumwa bwawe bwakiriwe.`);
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>
